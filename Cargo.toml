@@ -1,0 +1,11 @@
+[package]
+name = "tail-rs"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "tail"
+path = "tail.rs"
+
+[dependencies]
+tokio = { version = "1.0", features = ["full"] }
